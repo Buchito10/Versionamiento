@@ -19,6 +19,9 @@ export default function Home() {
             <a href="#flujo" className="button button--secondary">
               Ver flujo de trabajo
             </a>
+            <a href="/progreso" className="button button--secondary">
+   Ver progreso
+</a>
           </div>
         </div>
       </section>
