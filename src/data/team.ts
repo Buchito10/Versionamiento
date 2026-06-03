@@ -1,26 +1,26 @@
 export const teamMembers = [
   {
-    name: "Lider del equipo",
+    name: "Hugo",
     role: "Responsable de repositorio",
-    branch: "development",
+    branch: "hugo",
     task: "Configurar el proyecto, crear ramas, revisar pull requests y mantener main estable.",
   },
   {
-    name: "Integrante 1",
+    name: "Omar",
     role: "Interfaz",
-    branch: "integrante-1",
+    branch: "omar",
     task: "Mejorar estilos, espaciado, colores y componentes responsivos.",
   },
   {
-    name: "Integrante 2",
+    name: "Durazno",
     role: "Contenido",
-    branch: "integrante-2",
+    branch: "durazno",
     task: "Actualizar textos, datos del equipo y secciones informativas.",
   },
   {
-    name: "Integrante 3",
+    name: "Miguel",
     role: "Funcionalidad",
-    branch: "integrante-3",
+    branch: "miguel",
     task: "Agregar una nueva pagina, componente o mejora visible en la app.",
   },
 ];
