@@ -6,18 +6,18 @@ export default function Home() {
     <main>
       <section className="hero" aria-labelledby="page-title">
         <div className="hero__content">
-          <p className="eyebrow">Next.js + GitHub Flow</p>
-          <h1 id="page-title">Proyecto base para versionamiento en equipo</h1>
+          <p className="eyebrow">Next.js + GitHub Flow + Trabajo Colaborativo</p>
+          <h1 id="page-title">Plataforma de Versionamiento en Equipo</h1>
           <p className="hero__description">
-            Una app web responsiva preparada para que cada integrante practique
-            ramas, commits descriptivos y pull requests hacia development.
+            Aplicación web responsiva diseñada para estandarizar el flujo de trabajo. 
+            Practicamos el uso de ramas aisladas, commits semánticos y revisión de código mediante Pull Requests.
           </p>
           <div className="hero__actions" aria-label="Acciones principales">
             <a href="#equipo" className="button button--primary">
-              Ver equipo
+              Conocer al equipo
             </a>
             <a href="#flujo" className="button button--secondary">
-              Ver flujo
+              Ver flujo de trabajo
             </a>
           </div>
         </div>
@@ -25,8 +25,8 @@ export default function Home() {
 
       <section className="section" id="flujo" aria-labelledby="flow-title">
         <div className="section__heading">
-          <p className="eyebrow">Buenas practicas</p>
-          <h2 id="flow-title">Flujo de trabajo propuesto</h2>
+          <p className="eyebrow">Metodología Ágil</p>
+          <h2 id="flow-title">Nuestro Flujo de Trabajo</h2>
         </div>
 
         <div className="feature-grid">
@@ -42,8 +42,8 @@ export default function Home() {
 
       <section className="section section--muted" id="equipo" aria-labelledby="team-title">
         <div className="section__heading">
-          <p className="eyebrow">Ramas individuales</p>
-          <h2 id="team-title">Tablero del equipo</h2>
+          <p className="eyebrow">Roles y Responsabilidades</p>
+          <h2 id="team-title">Integrantes del Proyecto</h2>
         </div>
 
         <div className="team-grid">

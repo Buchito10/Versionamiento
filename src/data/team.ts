@@ -1,26 +1,26 @@
 export const teamMembers = [
   {
-    name: "Hugo",
+    name: "Hugo Mauricio Romero Rodriguez",
     role: "Responsable de repositorio",
     branch: "hugo",
-    task: "Configurar el proyecto, crear ramas, revisar pull requests y mantener main estable.",
+    task: "Estableció la arquitectura inicial del proyecto, administró el flujo de trabajo de las ramas principales (development y main) y auditó los Pull Requests del equipo.",
   },
   {
-    name: "Omar",
-    role: "Interfaz",
+    name: "Omar Hernandez Cervantez",
+    role: "Interfaz y Diseño",
     branch: "omar",
-    task: "Mejorar estilos, espaciado, colores y componentes responsivos.",
+    task: "Optimizó la experiencia e interfaz de usuario (UI/UX), estandarizó los estilos visuales y garantizó la adaptabilidad del diseño en distintos dispositivos.",
   },
   {
-    name: "Durazno",
-    role: "Contenido",
+    name: "Miguel Ángel Durazno Martínez",
+    role: "Gestión de Contenido",
     branch: "durazno",
-    task: "Actualizar textos, datos del equipo y secciones informativas.",
+    task: "Renovó íntegramente el contenido textual, organizó la estructura de datos del equipo y desarrolló la redacción de las secciones informativas del proyecto.",
   },
   {
-    name: "Miguel",
-    role: "Funcionalidad",
+    name: "Miguel Angel Leal Perez",
+    role: "Desarrollo de Funcionalidad",
     branch: "miguel",
-    task: "Agregar una nueva pagina, componente o mejora visible en la app.",
+    task: "Desarrolló nuevas interfaces de navegación, implementó componentes dinámicos y mejoró el rendimiento general de la lógica de la aplicación.",
   },
 ];
