@@ -1,26 +1,26 @@
 export const features = [
   {
     step: "01",
-    title: "Crear ramas ordenadas",
+    title: "Estrategia de Ramas (Branching)",
     description:
-      "El lider mantiene main estable, usa development para integrar avances y crea una rama personal para cada integrante.",
+      "El líder técnico preserva la rama main para producción, utiliza development para integración continua y asigna ramas aisladas para cada desarrollador.",
   },
   {
     step: "02",
-    title: "Trabajar cambios pequenos",
+    title: "Desarrollo Atómico",
     description:
-      "Cada integrante implementa una mejora concreta, prueba la app y registra avances con commits descriptivos.",
+      "Cada miembro se enfoca en mejoras modulares, realizando pruebas locales y registrando el progreso mediante commits semánticos y descriptivos.",
   },
   {
     step: "03",
-    title: "Abrir pull requests",
+    title: "Integración vía Pull Requests",
     description:
-      "Cuando una rama esta lista, se solicita fusionarla hacia development para que el lider revise y apruebe.",
+      "Al finalizar una tarea, se abre un PR hacia la rama development. Esto permite la revisión de código (Code Review) antes de la fusión definitiva.",
   },
   {
     step: "04",
-    title: "Documentar evidencias",
+    title: "Evidencia y Documentación",
     description:
-      "El primer commit debe quedar documentado con captura o video para comprobar el uso correcto del flujo.",
+      "Se requiere respaldar el primer commit funcional con captura de pantalla o video, garantizando la trazabilidad y el cumplimiento del GitHub Flow.",
   },
 ];
